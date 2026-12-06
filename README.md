@@ -4,8 +4,8 @@
 </header>
 <main>
   <h2>Maybe TODO List</h2>
-  <li>
-    <ul>maybe a graphical interface</ul>
-    <ul>maybe a coin system</ul>
-  </li>
+  <ul>
+    <li>maybe a graphical interface</li>
+    <li>maybe a coin system</li>
+  </ul>
 </main>
